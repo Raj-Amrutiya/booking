@@ -1,0 +1,241 @@
+/* Common Service Styles */
+.service-details-container {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.service-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 40px 20px;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                url('../images/plain.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    color: white;
+}
+
+.service-header h2 {
+    color: white;
+    margin-bottom: 15px;
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.service-header .service-type {
+    color: #f8f9fa;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.service-header .price {
+    color: rgb(118, 175, 206);
+    font-size: 1.3rem;
+    font-weight: bold;
+    background: rgba(255, 247, 247, 0.9);
+    padding: 10px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 10px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Card Styles */
+.route-card, .location-card, .service-card {
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    border: 1px solid #eee;
+}
+
+.card h4 {
+    color: #333;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgb(118, 175, 206);
+}
+
+/* Info Sections */
+.info-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgb(243, 245, 245);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.info-section p {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.info-section strong {
+    color: #333;
+    margin-right: 8px;
+}
+
+/* Schedule/Timing Styles */
+.schedule-container, .timing-container {
+    margin-top: 25px;
+}
+
+.schedule-container h5, .timing-container h5 {
+    color: #444;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.time-slots {
+    background: rgb(243, 245, 245);
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.time-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+/* Button Styles */
+.book-btn {
+    background-color: rgb(41, 101, 134);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.book-btn:hover {
+    background-color: rgb(31, 81, 107);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.book-btn i {
+    font-size: 0.9rem;
+}
+
+/* Status and Alert Styles */
+.status-badge {
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.alert {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .service-header h2 {
+        font-size: 2rem;
+    }
+
+    .info-section {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .time-info {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* Additional Utility Classes */
+.text-primary { color: rgb(41, 101, 134) !important; }
+.bg-primary { background-color: rgb(41, 101, 134) !important; }
+.text-success { color: #28a745 !important; }
+.text-warning { color: #ffc107 !important; }
+.text-danger { color: #dc3545 !important; }
+
+/* Operating Hours Style */
+.operating-hours {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.operating-hours h5 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+/* Availability Status */
+.availability-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    margin-top: 10px;
+}
+
+.available {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.unavailable {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Price Display */
+.price-display {
+    font-size: 1.2rem;
+    color: rgb(41, 101, 134);
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+/* Form Elements */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-control {
+    width: 100%;
+    padding: 0.375rem 0.75rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+    transition: border-color 0.15s ease-in-out;
+}
+
+.form-control:focus {
+    border-color: rgb(118, 175, 206);
+    outline: 0;
+    box-shadow: 0 0 0 0.2rem rgba(118, 175, 206, 0.25);
+} 

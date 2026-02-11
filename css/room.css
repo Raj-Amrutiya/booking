@@ -1,0 +1,9 @@
+.room {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+.room h3 {
+    margin: 0;
+}

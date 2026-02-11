@@ -1,0 +1,15 @@
+# Composer dependencies
+/vendor/
+
+# Mailer
+/PHPMailer/
+
+# Environment
+.env
+
+# Mac system files
+.DS_Store
+
+# Logs
+*.log
+
